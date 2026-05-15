@@ -1,0 +1,13 @@
+# Ignore frontend and backend dependencies
+backend/node_modules/
+frontend/node_modules/
+
+# Ignore frontend build artifacts
+frontend/dist/
+
+# Ignore system files
+.DS_Store
+
+# Ignore local environment files
+backend/.env
+frontend/.env
